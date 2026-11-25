@@ -48,3 +48,7 @@ betterttv.net
 localizeapi.com
 klipy.com
 live-video.net
+api.scpslgame.com
+sbg1.scpslgame.com
+scpslgame.com
+slac.scpslgame.com
